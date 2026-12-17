@@ -289,7 +289,7 @@ function wf(list,idx,done){
  const [w,kind,right,wrong]=list[idx];const opts=shuffle([right,...wrong]);
  S.innerHTML=`<div class="head"><h2>${u("m_wf")}</h2><span class="count">${idx+1} / ${list.length}</span></div>
  <div class="bar"><i style="width:${idx/list.length*100}%"></i></div><p>${u("find",{k:"<b>"+esc(u("k_"+kind))+"</b>"})}</p><div class="word">${esc(w)}</div>
- <div class="chips">${opts.map(o=>`<button data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="row"><button id="nx">Next</button></div>`;
+ <div class="chips">${opts.map(o=>`<button data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="row"><button id="nx">${u("next")}</button></div>`;
  const fb=$("#fb");let tried=false;
  S.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{if(tried)return;tried=true;const ok=b.dataset.o===right;
   b.classList.add(ok?"right":"wrong");if(!ok)S.querySelector(`.chips button[data-o="${right}"]`).classList.add("right");
