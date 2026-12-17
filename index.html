@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mrs Mina Demmou – English</title>
+<meta name="claude:search" content="A free study site for Bac and BEM English students with Mrs Mina Demmou's logo, in Arabic, French or English with small Arabic subtitles: units with lessons, exercises, summaries and tests to download, an online practice game and a quick search. Soft raised lavender surfaces in a dark aubergine frame with a floating bottom tab bar, plus a dark mode.">
+<link rel="icon" href="assets/badge.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#231938">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Mrs Mina">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Source+Sans+3:wght@400;600;700&family=Cairo:wght@400;600;700&family=Great+Vibes&display=swap">
+<style>
+:root{
+ --ground:#e3ddef;--panel:#f3f0f9;--card:#fbfaff;--ink:#1f1535;--mute:#655d80;--line:#e1daee;--grid:#e9e4f3;
+ --frame:#231938;--frame2:#3a2c58;--fink:#f3eefc;--fmute:#b4aacb;
+ --acc:#5b2bb0;--acc2:#7a45d1;--accl:#ece4fb;--gold:#d99a2b;
+ --sh:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(35,25,56,.05),0 12px 24px -14px rgba(35,25,56,.38),0 2px 5px rgba(35,25,56,.08);
+ --shUp:inset 0 1px 0 rgba(255,255,255,.95),0 20px 32px -16px rgba(35,25,56,.45),0 3px 8px rgba(35,25,56,.1);
+ --press:inset 0 2px 6px rgba(35,25,56,.16),inset 0 -1px 0 rgba(255,255,255,.8);
+ --fsh:inset 0 1px 0 rgba(255,255,255,.12),0 14px 28px -14px rgba(20,12,36,.7);
+ --hlbg:linear-gradient(160deg,#8a55e0,#5b2bb0 60%,#3e1a82);
+ --hlsh:inset 0 1px 0 rgba(255,255,255,.3),0 18px 30px -16px rgba(91,43,176,.85);
+ --body:'Cairo','Source Sans 3',system-ui,sans-serif;--head:'Cairo','Fredoka',sans-serif;
+ color-scheme:light}
+:root[data-theme=dark]{
+ --ground:#0d0915;--panel:#161021;--card:#1e172d;--ink:#f1ecfb;--mute:#a69dbf;--line:#2c2342;--grid:#261e38;
+ --frame:#07050c;--frame2:#2a2140;--acc:#9b6cf0;--acc2:#b48cf5;--accl:#2b2046;
+ --sh:inset 0 1px 0 rgba(255,255,255,.06),0 14px 26px -14px rgba(0,0,0,.8),0 2px 5px rgba(0,0,0,.4);
+ --shUp:inset 0 1px 0 rgba(255,255,255,.08),0 22px 34px -16px rgba(0,0,0,.9),0 3px 8px rgba(0,0,0,.5);
+ --press:inset 0 2px 6px rgba(0,0,0,.55),inset 0 -1px 0 rgba(255,255,255,.04);
+ color-scheme:dark}
+:root:not([lang=ar]){--body:'Source Sans 3',system-ui,sans-serif;--head:'Fredoka','Source Sans 3',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--ground);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip;font-variant-numeric:tabular-nums;padding-bottom:110px}
+button,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700}
+.sub{display:block;font-family:Cairo,sans-serif;direction:rtl;unicode-bidi:isolate;text-align:right;font-size:13px;font-weight:600;color:var(--mute);line-height:1.5;margin-top:2px}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[dir=rtl] .flip{transform:scaleX(-1)}
+.muted{color:var(--mute)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.card{background:var(--card);border-radius:22px;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:99px;border:0;background:var(--card);box-shadow:var(--sh);cursor:pointer;transition:transform .15s,box-shadow .15s,background .2s,color .2s;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.pill:hover{color:var(--acc)}
+.pill:active,.pill.on{box-shadow:var(--press);transform:translateY(1px)}
+.pill.on{background:var(--accl);color:var(--acc);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:99px;border:0;background:linear-gradient(180deg,var(--acc2),var(--acc));color:#fff;font-weight:700;cursor:pointer;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 18px -10px rgba(91,43,176,.8);transition:transform .15s,filter .2s}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:translateY(1px)}
+.btn.sec{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+
+.wrap{max-width:1400px;margin:0 auto;padding:14px clamp(12px,2vw,24px) 0}
+.bar{display:flex;align-items:center;gap:12px;padding:8px;border-radius:24px;background:linear-gradient(180deg,var(--frame2),var(--frame));color:var(--fink);box-shadow:var(--fsh)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;direction:ltr}
+.logo img{width:48px;height:48px;border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.logo b{display:block;font:400 26px/1 'Great Vibes',cursive}
+.logo small{display:block;color:var(--fmute);font-size:13px;margin-top:2px;font-family:var(--body)}
+.srch{margin-inline:auto;display:flex;align-items:center;gap:10px;min-height:44px;width:min(100%,420px);padding-inline:14px 8px;border-radius:99px;border:0;background:rgba(0,0,0,.32);box-shadow:inset 0 2px 6px rgba(0,0,0,.45),inset 0 -1px 0 rgba(255,255,255,.08);color:var(--fmute);cursor:pointer;text-align:start}
+.srch .orb{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e6d6ff,#8b5cf6 55%,#3b1b78);box-shadow:0 0 12px rgba(155,108,240,.6);flex:none}
+.srch span{flex:1}.srch>.ic{display:none}
+.tools{display:flex;align-items:center;gap:8px}
+.rnd{width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(180deg,#4a3a6c,#2a1f42);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 4px 10px rgba(0,0,0,.4);display:grid;place-items:center;cursor:pointer;color:var(--fink);text-decoration:none}
+.rnd:hover{color:#fff;filter:brightness(1.2)}
+.lang{display:flex;gap:2px;padding:3px;border-radius:99px;background:rgba(0,0,0,.32);box-shadow:inset 0 2px 6px rgba(0,0,0,.45)}
+.lang button{min-width:40px;height:38px;border:0;border-radius:99px;background:transparent;color:var(--fmute);font:700 14px/1 'Source Sans 3',Cairo,sans-serif;cursor:pointer}
+.lang button.on{background:var(--fink);color:var(--frame)}
+.join{background:linear-gradient(180deg,#f3c160,var(--gold));color:#2a1a05;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 16px -8px rgba(217,154,43,.9)}
+
+.shell{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;margin-top:16px;align-items:start}
+.rail{position:sticky;top:16px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 0;border-radius:32px;background:linear-gradient(180deg,var(--frame2),var(--frame));box-shadow:var(--fsh)}
+.rail a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--fmute);text-decoration:none;transition:background .2s,color .2s}
+.rail a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.rail a.on{background:var(--fink);color:var(--frame);box-shadow:0 4px 10px rgba(0,0,0,.4)}
+.rail hr{width:24px;border:0;border-top:1px solid rgba(255,255,255,.12);margin:4px 0}
+main{position:relative;background:var(--panel);border-radius:30px;padding:clamp(18px,3vw,34px);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 18px 40px -24px rgba(35,25,56,.45);min-height:70vh;isolation:isolate}
+.wm{position:absolute;inset:0;z-index:-1;background:url(assets/watermark.png) center 55%/min(70%,620px) no-repeat;opacity:.07;pointer-events:none;border-radius:inherit}
+:root[data-theme=dark] .wm{opacity:.05;filter:invert(1) hue-rotate(180deg)}
+
+.tabs{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:4px;padding:6px;border-radius:99px;background:linear-gradient(180deg,var(--frame2),var(--frame));box-shadow:0 18px 34px -12px rgba(20,12,36,.75),inset 0 1px 0 rgba(255,255,255,.12);max-width:calc(100% - 24px)}
+.tabs a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:99px;color:var(--fmute);text-decoration:none;font-weight:700;white-space:nowrap;transition:background .2s,color .2s}
+.tabs a:hover{color:#fff}
+.tabs a.on{background:var(--fink);color:var(--frame);box-shadow:inset 0 -2px 0 rgba(35,25,56,.12),0 3px 8px rgba(0,0,0,.35)}
+
+@media(max-width:1100px){.srch{width:44px;padding:0;justify-content:center;margin-inline-start:auto;margin-inline-end:0;color:var(--fink)}.srch span,.srch .orb{display:none}.srch>.ic{display:block}}
+@media(max-width:760px){
+ .shell{grid-template-columns:minmax(0,1fr)}.rail{display:none}
+ .logo small,.join span{display:none}.join{width:44px;padding:0;justify-content:center}
+ .logo b{font-size:21px}.logo img{width:42px;height:42px}
+ .bar{flex-wrap:wrap;row-gap:8px}.tools{gap:6px}
+ .tabs{left:10px;right:10px;transform:none;justify-content:space-between}
+ .tabs a{flex:1;flex-direction:column;gap:0;min-height:56px;padding:4px 2px;font-size:12px;border-radius:22px;justify-content:center}
+ main{border-radius:24px}
+}
+@media(max-width:420px){.lang button{min-width:34px}}
+
+.view{animation:in .3s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ph{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.ph h1{margin:0;font-size:clamp(30px,4vw,42px);line-height:1.2}
+.ph p{margin:6px 0 0;color:var(--mute);max-width:62ch}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.row>.lbl{font-weight:700;color:var(--mute)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:center;margin-bottom:24px}
+.hero h1{margin:0;font-size:clamp(34px,5vw,52px);line-height:1.2}
+.hero p{margin:12px 0 20px;color:var(--mute);font-size:18px;max-width:52ch}
+.plate{padding:18px;background:#fbfaff;display:grid;place-items:center}
+.plate img{width:100%;max-width:380px;height:auto}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.plate{order:-1;padding:10px}.plate img{max-width:230px}}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:24px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{display:block;padding:18px 20px;color:var(--ink);text-decoration:none;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
+.stat small{display:block;color:var(--mute);font-size:14px;line-height:1.4}
+.stat .sub{font-size:12px}
+.stat b{display:block;font:600 40px/1.1 Fredoka,sans-serif;margin:6px 0 4px}
+.stat .go{position:absolute;top:16px;inset-inline-end:16px;opacity:.55}
+/* the highlight follows the card under the finger / pointer / keyboard focus */
+.stat.on,.stat:hover,.stat:focus-visible,.stat:active{background:var(--hlbg);color:#fff;box-shadow:var(--hlsh);transform:translateY(-3px)}
+.stat.on small,.stat:hover small,.stat:focus-visible small,.stat:active small{color:rgba(255,255,255,.88)}
+.stats:is(:hover,:active,:focus-within) .stat.on:not(:hover):not(:active):not(:focus-visible){background:var(--card);color:var(--ink);box-shadow:var(--sh);transform:none}
+.stats:is(:hover,:active,:focus-within) .stat.on:not(:hover):not(:active):not(:focus-visible) small{color:var(--mute)}
+
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.units.one{grid-template-columns:minmax(0,1fr)}
+.unit{padding:22px;display:flex;flex-direction:column;gap:2px}
+.unit .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--acc);background:var(--accl);padding:2px 10px;border-radius:99px;box-shadow:var(--press)}
+.unit h3{margin:8px 0 0;font-size:21px;line-height:1.35}
+.items{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.items li{display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;padding:10px 12px;border-radius:16px;background:var(--panel);box-shadow:var(--press)}
+.items li.hit{outline:2px solid var(--acc)}
+.ty{font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--card);color:var(--acc);box-shadow:var(--sh);white-space:nowrap}
+.ty.Exam{color:#b3264a}.ty.Summary{color:#a86a00}.ty.Exercises{color:#1e7f4f}
+:root[data-theme=dark] .ty.Exam{color:#ff8aa5}:root[data-theme=dark] .ty.Summary{color:#f3c160}:root[data-theme=dark] .ty.Exercises{color:#6fdca6}
+.items .t{flex:1 1 200px;font-weight:700;line-height:1.45}.items .t>span{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.dls{display:flex;gap:6px;flex-wrap:wrap;margin-inline-start:auto}
+.dl{min-width:44px;height:44px;border-radius:22px;border:0;background:var(--card);box-shadow:var(--sh);display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 14px;color:var(--acc);text-decoration:none;font-size:14px;font-weight:700;white-space:nowrap}
+.dl:hover{background:var(--acc);color:#fff}
+.dl small{font-weight:400;opacity:.75;direction:ltr}
+.dl.go{background:linear-gradient(180deg,#f3c160,var(--gold));color:#2a1a05}
+.dl[disabled]{color:var(--mute);cursor:not-allowed;opacity:.65;font-weight:600}
+.dl[disabled]:hover{background:var(--card);color:var(--mute)}
+.cov{width:42px;height:59px;border-radius:6px;object-fit:cover;flex:none;box-shadow:0 4px 10px -4px rgba(35,25,56,.5)}
+.stl{font-style:normal;font-weight:700;color:var(--acc)}
+.list{padding:20px}
+.soon{font-size:14px;color:var(--mute);margin:14px 2px 0}
+.none{padding:14px;color:var(--mute)}
+
+.ov{position:fixed;inset:0;z-index:50;background:rgba(13,9,21,.45);backdrop-filter:blur(6px);display:none;align-items:flex-start;justify-content:center;padding:12vh 16px 0}
+.ov.open{display:flex}
+.pal{width:min(100%,560px);padding:8px;animation:in .2s ease-out}
+.pal input{width:100%;border:0;background:transparent;font-size:17px;padding:12px;outline:0}
+.pal ul{list-style:none;margin:0;padding:4px 0 0;border-top:1px solid var(--line);max-height:50vh;overflow:auto}
+.pal li button{width:100%;display:flex;align-items:center;gap:10px;padding:10px 12px;border:0;border-radius:14px;background:transparent;cursor:pointer;text-align:start}
+.pal li button:hover,.pal li button.sel{background:var(--accl)}
+.welcome{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(13,9,21,.55);backdrop-filter:blur(8px)}
+.welcome.open{display:flex}
+.wbox{width:min(100%,460px);padding:26px 22px;text-align:center;animation:in .25s ease-out}
+.wbox img{width:84px;height:84px;border-radius:50%;box-shadow:var(--sh)}
+.wbox h2{margin:10px 0 2px;font-size:26px}
+.wbox p{margin:0 0 16px;color:var(--mute)}
+.wbox .choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wbox .choices button{min-height:96px;border:0;border-radius:20px;background:var(--panel);box-shadow:var(--sh);cursor:pointer;font-weight:700;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--ink)}
+.wbox .choices button:hover,.wbox .choices button:focus-visible{background:var(--hlbg);color:#fff;box-shadow:var(--hlsh)}
+.wbox .choices .ic{width:26px;height:26px}
+.wbox .choices.three{grid-template-columns:1fr}
+.wbox .choices.three button{min-height:56px;flex-direction:row}
+.wbox .wlang{display:flex;justify-content:center;margin-bottom:12px}
+.wbox .wlang .lang{background:var(--frame)}
+.wbox .skip{margin-top:14px;background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;min-height:44px}
+.empty-card{padding:28px;text-align:center}
+.empty-card p{color:var(--mute);margin:8px 0 18px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header class="bar">
+  <a class="logo" href="#home"><img src="assets/badge.png" width="48" height="48" alt="Mrs Mina Demmou"><span><b>Mrs Mina Demmou</b><small id="tagline"></small></span></a>
+  <button class="srch" id="openK"><span class="orb"></span><svg class="ic"><use href="#i-search"/></svg><span id="srchT"></span></button>
+  <div class="tools">
+    <div class="lang" id="lang" role="group" aria-label="اللغة · Langue · Language"></div>
+    <button class="rnd" id="theme" aria-label="Light / dark"><svg class="ic" id="thIc"><use href="#i-moon"/></svg></button>
+    <a class="btn join" href="https://www.instagram.com/mrs_mina.eng/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-insta"/></svg><span id="joinT"></span></a>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="rail" id="rail" aria-label="Pages"></nav>
+  <main><div class="wm" aria-hidden="true"></div><div id="main"></div></main>
+</div>
+</div>
+
+<nav class="tabs" id="tabs" aria-label="Pages"></nav>
+
+<div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="wT"><div class="card wbox" id="wbox"></div></div>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="card pal"><input id="q" autocomplete="off"><ul id="res"></ul></div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+<symbol id="i-exam" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<script>
+{
+const ic = (n, c = 'ic') => `<svg class="${c}"><use href="#i-${n}"/></svg>`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const INSTA = 'https://www.instagram.com/mrs_mina.eng/';
+
+// ---------- language ----------
+// Every text is [Arabic, French, English]. In French and English a small Arabic subtitle sits under titles.
+const LANGS = [['ar','ع'],['fr','FR'],['en','EN']];
+const I = {ar:0, fr:1, en:2};
+let lang = 'ar';
+try { const s = localStorage.getItem('md-lang'); if (s in I) lang = s; } catch (e) {}
+const L = a => Array.isArray(a) ? a[I[lang]] : a;
+const sub = a => lang !== 'ar' && Array.isArray(a) ? `<small class="sub">${esc(a[0])}</small>` : '';
+const T = {
+ tagline:['إنجليزية البكالوريا والمتوسط','Anglais Bac et BEM','Bac & BEM English'],
+ search:['ابحث عن درس أو تمرين…','Chercher un cours, un exercice…','Search a lesson or exercise…'],
+ follow:['تابعني على إنستغرام','Suivez-moi sur Instagram','Follow on Instagram'],
+ home:['الرئيسية','Accueil','Home'], bac:['البكالوريا','Bac','Bac'], bem:['المتوسط','BEM','BEM'], exams:['الاختبارات','Examens','Tests'],
+ heroT:['علامة كاملة في الإنجليزية','La note maximale en anglais','Full mark English'],
+ heroP:['دروس وتمارين وملخصات واختبارات مجانية لتلاميذ البكالوريا والمتوسط.','Cours, exercices, résumés et examens gratuits pour les élèves du Bac et du BEM.','Free lessons, exercises, summaries and tests for Bac and BEM students.'],
+ startBac:['ابدأ بالبكالوريا','Commencer le Bac','Start with Bac'], goBem:['دروس المتوسط','Cours du BEM','BEM lessons'],
+ stGame:['لعبة التدريب','Jeu d’entraînement','Practice game'], stGameS:['تمارين مع تصحيح فوري','exercices corrigés tout de suite','exercises marked at once'],
+ free:['تحميل مجاني','téléchargement gratuit','free download'],
+ wip:['قيد التحضير','En préparation','In preparation'], wipP:['تُضاف الملفات هنا قريبًا. تابع إنستغرام لتعرف متى تُنشر.','Les fichiers arrivent bientôt ici. Suivez Instagram pour savoir quand.','Files will be added here soon. Follow Instagram to know when.'],
+ wHi:['مرحبًا بك!','Bienvenue !','Welcome!'], wLevel:['في أي مستوى تدرس؟','Tu es en quelle année ?','Which level are you in?'], wStream:['ما هي شعبتك؟','Quelle est ta filière ?','Which is your stream?'], wSkip:['تخطَّ، سأتصفّح كل شيء','Passer, je regarde tout','Skip, show me everything'],
+ bacL:['بكالوريا · السنة الثالثة ثانوي','Bac · 3e année secondaire','Bac · 3rd year secondary'], bemL:['متوسط · السنة الرابعة','BEM · 4e année moyenne','BEM · 4th year middle'], change:['غيّر مستواي','Changer de niveau','Change my level'],
+ stBac:['ملفات البكالوريا','Fichiers du Bac','Bac files'], stBem:['ملفات المتوسط','Fichiers du BEM','BEM files'], stEx:['اختبارات وتمارين','Examens et exercices','Tests & exercises'],
+ ready:['{n} جاهز للتحميل','{n} à télécharger','{n} ready to download'],
+ bacSub:['السنة الثالثة ثانوي · جميع الشعب','3e année secondaire · toutes les filières','Third year secondary · all streams'],
+ bemT:['شهادة التعليم المتوسط','BEM','BEM'], bemSub:['السنة الرابعة متوسط','4e année moyenne','Fourth year middle school'],
+ practise:['تدرّب على الإنترنت','S’entraîner en ligne','Practise online'], find:['ابحث عن درس','Trouver un cours','Find a lesson'],
+ stream:['شعبتك','Ta filière','Your stream'], all:['الكل','Tout','All'],
+ sAll:['كل الشعب','Toutes','All streams'], sLit:['آداب ولغات','Lettres et langues','Letters & languages'], sSci:['علمية','Scientifique','Scientific'],
+ Lesson:['دروس','Cours','Lessons'], Exercises:['تمارين','Exercices','Exercises'], Summary:['ملخصات','Résumés','Summaries'], Exam:['اختبارات','Examens','Tests'],
+ Lesson1:['درس','Cours','Lesson'], Exercises1:['تمارين','Exercices','Exercises'], Summary1:['ملخص','Résumé','Summary'], Exam1:['اختبار','Examen','Test'],
+ unit:['الوحدة','Unité','Unit'], allUnits:['كل الوحدات','Toutes les unités','All units'],
+ none:['لا شيء هنا بعد · يُضاف قريبًا','Rien ici pour le moment · bientôt','Nothing here yet · coming soon'],
+ dl:['تحميل','Télécharger','Download'], open:['افتح','Ouvrir','Open'], soonBtn:['قريبًا','Bientôt','Soon'],
+ exT:['الاختبارات والتمارين','Examens et exercices','Tests and exercises'], exSub:['نماذج اختبارات وسلاسل تمارين مع الحلول','Sujets types et séries d’exercices corrigés','Model tests and exercise series with answer keys'],
+ page:['صفحة','Page','Page'], noMatch:['لا نتيجة','Aucun résultat','No match']
+};
+const t = (k, v = {}) => L(T[k]).replace(/\{(\w)\}/g, (_, x) => v[x]);
+
+// ---------- content ----------
+// st: stream ('lit' or 'sci', missing = all) · c: cover · f: files
+const F = (n, sz) => [['dl', 'files/'+n+'.pdf', sz]];
+const ALL = [
+ {id:'b1',lv:'bac',u:1,ty:'Lesson',t:['التعبير عن التنازل (Concession)','Exprimer la concession','Expressing concession'],s:'although, though, even though, despite, in spite of'},
+ {id:'b2',lv:'bac',u:1,ty:'Lesson',t:['أدوات الزمن (Time conjunctions)','Les conjonctions de temps','Time conjunctions'],s:'as soon as, when, after, before, until'},
+ {id:'b3',lv:'bac',u:1,ty:'Lesson',t:['العادة والقدرة والإلزام في الماضي','Habitude, capacité et obligation au passé','Past habit, ability and obligation'],s:'used to, could, managed to, was able to, had to'},
+ {id:'b5',lv:'bac',u:1,ty:'Exercises',t:['ابنِ فقرتك · الحضارات','Construis ton paragraphe · Civilisations','Build your paragraph · Civilizations'],s:['كتيّب مجاني لكل مواضيع فقرة البكالوريا','Livret gratuit · tous les sujets de paragraphe du Bac','Free booklet · every Bac paragraph topic']},
+ {id:'b6',lv:'bac',u:2,ty:'Lesson',t:['التعبير عن الشرط (Condition)','Exprimer la condition','Expressing condition'],s:'as long as, provided that, only if, but only if'},
+ {id:'b7',lv:'bac',u:2,ty:'Lesson',t:['Unless','Unless','Unless'],s:['إعادة صياغة if… not بـ unless على نمط البكالوريا','Réécrire if… not avec unless, style Bac','Rewrite if… not with unless, Bac style']},
+ {id:'b8',lv:'bac',u:2,ty:'Exercises',t:['كتيّب القواعد: الشرط و unless','Livret de grammaire : condition et unless','Grammar booklet: condition & unless'],s:['دروس وتمارين مع الحلول','Cours et exercices corrigés','Lessons and exercises with answers']},
+ {id:'b9',lv:'bac',u:2,ty:'Exercises',t:['كتيّب كتابة الفقرة','Livret d’écriture du paragraphe','Paragraph-writing booklet'],s:['المشكلة، الأسباب، النتائج، الحلول','Problème, causes, conséquences, solutions','Problem, causes, consequences, solutions']},
+ {id:'b10',lv:'bac',u:2,ty:'Exam',t:['خمسة اختبارات عن الأخلاق والفساد','Cinq examens sur l’éthique et la corruption','Five tests on ethics & corruption'],s:['اختبارات كاملة مع سلّم التنقيط','Sujets complets avec barème','Full model tests with marking grids']},
+ {id:'b15',lv:'bac',u:9,ty:'Exercises',t:['ساحة تدريب البكالوريا · على الإنترنت','Arène du Bac · en ligne','Bac English Arena · online'],s:['إعادة صياغة، أصوات، فقرة، واختبار سريع على 20 مع تصحيح فوري','Réécriture, sons, paragraphe et sprint sur 20, corrigés tout de suite','Rewriting, sounds, paragraph builder and a timed sprint /20, marked at once'],f:[['open','arena/','']]},
+ {id:'b16',lv:'bac',u:9,st:'lit',ty:'Exercises',t:['منطقة التدريب · آداب ولغات','Zone d’entraînement · lettres et langues','Bac Training Zone · letters & languages'],s:['20 سلسلة · 225 تمرينًا · 3 مستويات · مع الحلول','20 séries · 225 exercices · 3 niveaux · corrigés','20 series · 225 exercises · 3 levels · answer keys'],f:F('Bac_Training_Zone_LIT_Exercises','1.1 MB')},
+ {id:'b17',lv:'bac',u:9,st:'sci',ty:'Exercises',c:'bac-sci-training-zone',t:['منطقة التدريب · الشعب العلمية','Zone d’entraînement · filières scientifiques','Bac Training Zone · scientific streams'],s:['20 سلسلة · 223 تمرينًا · 3 مستويات · مع الحلول','20 séries · 223 exercices · 3 niveaux · corrigés','20 series · 223 exercises · 3 levels · answer keys'],f:F('Bac_Training_Zone_SCI_Exercises','1.1 MB')},
+ {id:'b18',lv:'bac',u:9,st:'lit',ty:'Exercises',c:'bac-lit-paragraph-lab',t:['مخبر الفقرة · آداب ولغات','Paragraph Lab · lettres et langues','Paragraph Lab · letters & languages'],s:['10 مهام و6 طرق لبناء الفقرة','10 missions et 6 méthodes pour construire un paragraphe','10 missions · 6 methods to build a paragraph'],f:F('Paragraph_Lab_LIT','0.5 MB')},
+ {id:'b19',lv:'bac',u:9,st:'sci',ty:'Exercises',t:['مخبر الفقرة · الشعب العلمية','Paragraph Lab · filières scientifiques','Paragraph Lab · scientific streams'],s:['10 مهام و6 طرق لبناء الفقرة','10 missions et 6 méthodes pour construire un paragraphe','10 missions · 6 methods to build a paragraph'],f:F('Paragraph_Lab_SCI','0.5 MB')},
+ {id:'m1',lv:'bem',u:0,ty:'Lesson',t:['المبني للمجهول · الماضي البسيط (Passive voice)','La voix passive · prétérit','Passive voice · past simple'],s:['الاختراعات والاكتشافات','Inventions et découvertes','Inventions & discoveries']},
+ {id:'m2',lv:'bem',u:0,ty:'Summary',t:['قائمة الأفعال الشاذة (Irregular verbs)','Liste des verbes irréguliers','Irregular verbs list'],s:['المصدر، الماضي، اسم المفعول','Base verbale, prétérit, participe passé','Base form, past simple, past participle']},
+ {id:'m3',lv:'bem',u:0,ty:'Summary',t:['نموذج كتابة: اختراع','Modèle d’écriture : une invention','Writing model: an invention'],s:['مخطط الفقرة ونموذج','Plan et modèle de paragraphe','Paragraph plan and model']},
+ {id:'m4',lv:'bem',u:0,ty:'Summary',t:['نموذج كتابة: معلم تاريخي','Modèle d’écriture : un monument','Writing model: a landmark'],s:['مخطط الفقرة ونموذج','Plan et modèle de paragraphe','Paragraph plan and model']},
+ {id:'m5',lv:'bem',u:0,ty:'Summary',t:['نموذج كتابة: شخصية بارزة','Modèle d’écriture : une personnalité','Writing model: an outstanding figure'],s:['مخطط الفقرة ونموذج','Plan et modèle de paragraphe','Paragraph plan and model']}
+];
+// item 1: only what can be opened or downloaded is shown
+const items = ALL.filter(x => x.f);
+const units = [
+ {lv:'bac',u:1,t:['الحضارات القديمة','Les civilisations anciennes','Ancient Civilizations']},
+ {lv:'bac',u:2,t:['الأخلاق في الأعمال','L’éthique dans les affaires','Ethics in Business']},
+ {lv:'bac',u:9,t:['تدريب لكل الوحدات','Entraînement pour toutes les unités','Training for every unit']},
+ {lv:'bem',u:0,t:['أساسيات شهادة التعليم المتوسط','L’essentiel du BEM','BEM essentials']}
+];
+const TYPES = ['Lesson','Exercises','Summary','Exam'];
+const STREAMS = {all:'sAll', lit:'sLit', sci:'sSci'};
+const isExam = x => x.ty==='Exam'||x.ty==='Exercises';
+const pages = [{id:'home',i:'home'},{id:'bac',i:'cap'},{id:'bem',i:'book'},{id:'exams',i:'exam'}];
+
+// ---------- state ----------
+let typeF = 'All', hit = null, streamF = 'all', level = '';
+try { level = localStorage.getItem('md-level') || ''; } catch (e) {}
+try { streamF = localStorage.getItem('md-stream') || 'all'; } catch (e) {}
+const inStream = x => streamF==='all' || !x.st || x.st===streamF;
+
+// ---------- pieces ----------
+const dlBtns = x => x.f
+ ? `<span class="dls">${x.f.map(([k,h,sz])=>k==='open'
+   ? `<a class="dl go" href="${h}" target="_blank" rel="noopener">${ic('play','ic flip')}${t('open')}</a>`
+   : `<a class="dl" href="${h}" download>${ic('dl')}${t('dl')} <small>${sz}</small></a>`).join('')}</span>`
+ : `<span class="dls"><button class="dl" disabled>${t('soonBtn')}</button></span>`;
+const lead = x => x.c ? `<img class="cov" src="assets/covers/${x.c}.jpg" width="42" height="59" alt="" loading="lazy">` : `<span class="ty ${x.ty}">${t(x.ty+'1')}</span>`;
+const itemRow = x => `<li id="it-${x.id}" class="${hit===x.id?'hit':''}">${lead(x)}<span class="t">${esc(L(x.t))}${sub(x.t)}<span>${x.st?`<em class="stl">${t(STREAMS[x.st])}</em> · `:''}<bdi>${esc(L(x.s))}</bdi></span></span>${dlBtns(x)}</li>`;
+const unitTag = un => un.lv==='bem' ? 'BEM' : un.u===9 ? t('allUnits') : t('unit')+' '+un.u;
+const unitCard = (un, list) => `<article class="card unit"><span class="tag">${unitTag(un)}</span><h3>${esc(L(un.t))}</h3>${sub(un.t)}<ul class="items">${list.map(itemRow).join('') || `<li class="none">${t('none')}</li>`}</ul></article>`;
+const head = (k, sk, acts = '') => `<div class="ph"><div><h1>${t(k)}</h1>${sub(T[k])}<p>${t(sk)}</p></div><div class="acts">${acts}</div></div>`;
+const streamPills = () => `<div class="row" role="group"><span class="lbl">${t('stream')}</span>${Object.entries(STREAMS).map(([k,n])=>`<button class="pill ${streamF===k?'on':''}" data-stream="${k}">${t(n)}</button>`).join('')}</div>`;
+
+// a type pill only appears when that level has at least one file of that type
+const typePillsFor = list => { const have = TYPES.filter(k=>list.some(x=>x.ty===k)); if (have.length < 2) return '';
+ if (typeF!=='All' && !have.includes(typeF)) typeF = 'All';
+ return `<div class="row" role="group">${['All',...have].map(k=>`<button class="pill ${typeF===k?'on':''}" data-type="${k}">${k==='All'?t('all'):t(k)}</button>`).join('')}</div>`; };
+const unitsGrid = (lv, pickFn, cls = '') => { const cards = units.filter(u=>u.lv===lv).map(u=>[u,pickFn(u)]).filter(([,l])=>l.length);
+ return cards.length ? `<div class="units ${cls}">${cards.map(([u,l])=>unitCard(u,l)).join('')}</div>` : emptyCard(); };
+const emptyCard = () => `<div class="card empty-card"><h3>${t('wip')}</h3>${sub(T.wip)}<p>${t('wipP')}</p><a class="btn" href="${INSTA}" target="_blank" rel="noopener">${ic('insta')}${t('follow')}</a></div>`;
+
+const views = {
+ home(){
+  const bac = items.filter(x=>x.lv==='bac'), bem = items.filter(x=>x.lv==='bem'), ex = items.filter(isExam);
+  const stat = (on, href, k, n, s, ext) => `<a class="card stat ${on?'on':''}" href="${href}"${ext?' target="_blank" rel="noopener"':''}>${ic('arrow','ic go flip')}<small>${t(k)}</small>${sub(T[k])}<b data-n="${n}">${n}</b><small>${s}</small></a>`;
+  const lv = level==='bem' ? 'bem' : 'bac';
+  return `<section class="hero"><div><h1>${t('heroT')}</h1>${sub(T.heroT)}<p>${t('heroP')}</p>
+    <div class="acts"><a class="btn" href="#${lv}">${ic(lv==='bac'?'cap':'book')}${t(lv==='bac'?'startBac':'goBem')}</a><a class="btn sec" href="arena/">${ic('play','ic flip')}${t('practise')}</a><button class="btn sec" data-welcome>${t('change')}</button></div></div>
+    <div class="card plate"><img src="assets/logo.png" width="900" height="665" alt="Mrs Mina Demmou, English teacher"></div></section>`
+  + `<div class="stats">
+    ${stat(lv==='bac','#bac','stBac',bac.length,t('free'))}
+    ${stat(lv==='bem','#bem','stBem',bem.length,bem.length?t('free'):t('soonBtn'))}
+    ${stat(0,'#exams','stEx',ex.length,t('free'))}
+    ${stat(0,'arena/','stGame',5,t('stGameS'))}</div>`
+  + unitsGrid(lv, u => items.filter(x=>x.lv===u.lv&&x.u===u.u&&inStream(x)).slice(0,3));
+ },
+ bac(){ const all = items.filter(x=>x.lv==='bac'&&inStream(x));
+  return head('bac','bacSub',`<a class="btn sec" href="arena/">${ic('play','ic flip')}${t('practise')}</a><button class="btn" data-k>${ic('search')}${t('find')}</button>`)
+  + streamPills() + typePillsFor(all)
+  + unitsGrid('bac', u => all.filter(x=>x.u===u.u&&(typeF==='All'||x.ty===typeF))); },
+ bem(){ const all = items.filter(x=>x.lv==='bem');
+  return head('bemT','bemSub', all.length ? `<button class="btn" data-k>${ic('search')}${t('find')}</button>` : '')
+  + typePillsFor(all)
+  + unitsGrid('bem', u => all.filter(x=>x.u===u.u&&(typeF==='All'||x.ty===typeF)), 'one'); },
+ exams(){ const l = items.filter(x=>isExam(x)&&inStream(x));
+  return head('exT','exSub') + streamPills()
+  + (l.length ? `<div class="card list"><ul class="items" style="margin:0">${l.map(itemRow).join('')}</ul></div>` : emptyCard()); }
+};
+
+// ---------- render / routing ----------
+const root = document.documentElement;
+const rail = document.getElementById('rail'), tabs = document.getElementById('tabs'), main = document.getElementById('main');
+function route(){ const id = (location.hash||'#home').slice(1); return views[id] ? id : 'home'; }
+function chrome(){
+ root.lang = lang; root.dir = lang==='ar' ? 'rtl' : 'ltr';
+ document.getElementById('tagline').textContent = t('tagline');
+ document.getElementById('srchT').textContent = t('search');
+ document.getElementById('openK').setAttribute('aria-label', t('search'));
+ document.getElementById('joinT').textContent = t('follow');
+ document.getElementById('q').placeholder = t('search');
+ document.getElementById('lang').innerHTML = LANGS.map(([k,n])=>`<button class="${lang===k?'on':''}" data-lang="${k}" aria-pressed="${lang===k}">${n}</button>`).join('');
+}
+function render(anim = true){
+ const id = route();
+ const cur = p => p.id===id ? 'class="on" aria-current="page"' : '';
+ rail.innerHTML = pages.map(p=>`<a ${cur(p)} href="#${p.id}" title="${t(p.id)}" aria-label="${t(p.id)}">${ic(p.i)}</a>`).join('') + `<hr><a href="${INSTA}" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">${ic('insta')}</a>`;
+ tabs.innerHTML = pages.map(p=>`<a ${cur(p)} href="#${p.id}">${ic(p.i)}<span>${t(p.id)}</span></a>`).join('');
+ main.innerHTML = `<div class="${anim?'view':''}">${views[id]()}</div>`;
+ countUp();
+ if (hit) { const el = document.getElementById('it-'+hit); if (el) el.scrollIntoView({block:'center',behavior:'smooth'}); hit = null; }
+}
+function countUp(){
+ if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ for (const b of main.querySelectorAll('[data-n]')) { const n = +b.dataset.n, t0 = performance.now();
+  const step = tm => { const p = Math.min(1,(tm-t0)/900); b.textContent = Math.round(n*(1-Math.pow(1-p,3))); if (p<1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
+}
+addEventListener('hashchange', () => { typeF = 'All'; render(); scrollTo(0,0); });
+main.addEventListener('click', e => {
+ const b = e.target.closest('button'); if (!b) return;
+ if (b.dataset.type) { typeF = b.dataset.type; render(false); }
+ else if (b.dataset.stream) { streamF = b.dataset.stream; try { localStorage.setItem('md-stream', streamF); } catch (e) {} render(false); }
+ else if ('k' in b.dataset) openK();
+ else if ('welcome' in b.dataset) openWelcome();
+});
+document.getElementById('lang').addEventListener('click', e => {
+ const b = e.target.closest('[data-lang]'); if (!b) return;
+ lang = b.dataset.lang; try { localStorage.setItem('md-lang', lang); } catch (e) {}
+ chrome(); render(false);
+});
+
+// ---------- theme with circular reveal ----------
+const thBtn = document.getElementById('theme');
+let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+try { theme = localStorage.getItem('md-theme') || theme; } catch (e) {}
+const setTheme = th => { theme = th; root.dataset.theme = th; document.querySelector('#thIc use').setAttribute('href', th==='dark'?'#i-sun':'#i-moon'); try { localStorage.setItem('md-theme', th); } catch (e) {} };
+setTheme(theme);
+thBtn.addEventListener('click', () => {
+ const next = theme==='dark' ? 'light' : 'dark';
+ if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return setTheme(next);
+ const r = thBtn.getBoundingClientRect(), x = r.left + r.width/2, y = r.top + r.height/2;
+ const R = Math.hypot(Math.max(x, innerWidth-x), Math.max(y, innerHeight-y));
+ const tr = document.startViewTransition(() => setTheme(next));
+ tr.ready.then(() => root.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${R}px at ${x}px ${y}px)`]},{duration:700,easing:'ease-in-out',pseudoElement:'::view-transition-new(root)'})).catch(()=>{});
+});
+
+// ---------- search palette ----------
+const ov = document.getElementById('ov'), q = document.getElementById('q'), res = document.getElementById('res');
+let sel = 0, found = [];
+function openK(){ ov.classList.add('open'); q.value=''; search(); q.focus(); }
+function closeK(){ ov.classList.remove('open'); document.getElementById('openK').focus(); }
+function search(){
+ const s = q.value.trim().toLowerCase();
+ found = [...pages.map(p=>({k:'p',id:p.id,t:t(p.id),s:t('page'),all:T[p.id].join(' ')})),
+   ...items.map(x=>({k:'i',id:x.id,lv:x.lv,t:L(x.t),s:(x.lv==='bac'?'Bac':'BEM')+' · '+t(x.ty+'1'),all:[x.t,x.s].flat().join(' ')}))]
+  .filter(x => !s || (x.all+' '+x.s).toLowerCase().includes(s)).slice(0,8);
+ sel = 0; drawRes();
+}
+function drawRes(){ res.innerHTML = found.map((x,k)=>`<li><button class="${k===sel?'sel':''}" data-k2="${k}">${ic(x.k==='p'?'home':'book')}<span style="flex:1">${esc(x.t)}</span><small class="muted">${esc(x.s)}</small></button></li>`).join('') || `<li class="muted" style="padding:12px">${t('noMatch')}</li>`; }
+function pick(x){ closeK(); if (!x) return; if (x.k==='p') location.hash = x.id; else { hit = x.id; const tgt = x.lv==='bac'?'bac':'bem'; typeF='All'; if (route()===tgt) render(false); else location.hash = tgt; } }
+document.getElementById('openK').addEventListener('click', openK);
+q.addEventListener('input', search);
+res.addEventListener('click', e => { const b = e.target.closest('[data-k2]'); if (b) pick(found[+b.dataset.k2]); });
+ov.addEventListener('click', e => { if (e.target === ov) closeK(); });
+addEventListener('keydown', e => {
+ if ((e.metaKey||e.ctrlKey) && e.key.toLowerCase()==='k') { e.preventDefault(); ov.classList.contains('open') ? closeK() : openK(); }
+ else if (ov.classList.contains('open')) {
+  if (e.key==='Escape') closeK();
+  else if (e.key==='ArrowDown') { sel = Math.min(sel+1, found.length-1); drawRes(); e.preventDefault(); }
+  else if (e.key==='ArrowUp') { sel = Math.max(sel-1, 0); drawRes(); e.preventDefault(); }
+  else if (e.key==='Enter') pick(found[sel]);
+ }
+});
+
+// ---------- item 2: first visit asks the level and the stream ----------
+const wel = document.getElementById('welcome'), wbox = document.getElementById('wbox');
+let wStep = 'level';
+function drawWelcome(){
+ const langs = `<div class="wlang"><div class="lang">${LANGS.map(([k,n])=>`<button class="${lang===k?'on':''}" data-wlang="${k}" aria-pressed="${lang===k}">${n}</button>`).join('')}</div></div>`;
+ const choice = (data, icon, label) => `<button ${data}>${ic(icon)}<span>${label}</span></button>`;
+ wbox.innerHTML = langs + `<img src="assets/badge.png" width="84" height="84" alt=""><h2 id="wT">${t('wHi')}</h2>`
+  + (wStep==='level'
+   ? `<p>${t('wLevel')}</p><div class="choices">${choice('data-lv="bac"','cap',t('bacL'))}${choice('data-lv="bem"','book',t('bemL'))}</div>`
+   : `<p>${t('wStream')}</p><div class="choices three">${choice('data-st="lit"','book',t('sLit'))}${choice('data-st="sci"','exam',t('sSci'))}${choice('data-st="all"','cap',t('sAll'))}</div>`)
+  + `<button class="skip" data-skip>${t('wSkip')}</button>`;
+ const f = wbox.querySelector('[data-lv],[data-st]'); if (f) f.focus();
+}
+function openWelcome(){ wStep = 'level'; drawWelcome(); wel.classList.add('open'); }
+function closeWelcome(hash){
+ wel.classList.remove('open');
+ try { localStorage.setItem('md-level', level || 'all'); localStorage.setItem('md-stream', streamF); } catch (e) {}
+ if (hash && location.hash !== hash) location.hash = hash; else render(false);
+}
+wbox.addEventListener('click', e => {
+ const b = e.target.closest('button'); if (!b) return;
+ if (b.dataset.wlang) { lang = b.dataset.wlang; try { localStorage.setItem('md-lang', lang); } catch (e) {} chrome(); render(false); drawWelcome(); }
+ else if (b.dataset.lv === 'bem') { level = 'bem'; closeWelcome('#bem'); }
+ else if (b.dataset.lv === 'bac') { level = 'bac'; wStep = 'stream'; drawWelcome(); }
+ else if (b.dataset.st) { streamF = b.dataset.st; closeWelcome('#bac'); }
+ else if ('skip' in b.dataset) { level = level || 'all'; closeWelcome(); }
+});
+addEventListener('keydown', e => { if (e.key === 'Escape' && wel.classList.contains('open')) { level = level || 'all'; closeWelcome(); } });
+
+chrome();
+render();
+if (!level) openWelcome();
+
+// ---------- item 5: installable on phones, works offline for files already opened ----------
+if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>
