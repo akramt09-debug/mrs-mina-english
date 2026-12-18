@@ -255,7 +255,7 @@ const T = {
  sAll:['كل الشعب','Toutes','All streams'], sLit:['آداب ولغات','Lettres et langues','Letters & languages'], sSci:['علمية','Scientifique','Scientific'],
  Lesson:['دروس','Cours','Lessons'], Exercises:['تمارين','Exercices','Exercises'], Summary:['ملخصات','Résumés','Summaries'], Exam:['اختبارات','Examens','Tests'],
  Lesson1:['درس','Cours','Lesson'], Exercises1:['تمارين','Exercices','Exercises'], Summary1:['ملخص','Résumé','Summary'], Exam1:['اختبار','Examen','Test'],
- unit:['الوحدة','Unité','Unit'], allUnits:['كل الوحدات','Toutes les unités','All units'],
+ unit:['الوحدة','Unité','Unit'], allUnits:['كل الوحدات','Toutes les unités','All units'], gram:['قواعد','Grammaire','Grammar'],
  none:['لا شيء هنا بعد · يُضاف قريبًا','Rien ici pour le moment · bientôt','Nothing here yet · coming soon'],
  dl:['تحميل','Télécharger','Download'], open:['افتح','Ouvrir','Open'], soonBtn:['قريبًا','Bientôt','Soon'],
  exT:['الاختبارات والتمارين','Examens et exercices','Tests and exercises'], exSub:['نماذج اختبارات وسلاسل تمارين مع الحلول','Sujets types et séries d’exercices corrigés','Model tests and exercise series with answer keys'],
@@ -267,12 +267,33 @@ const t = (k, v = {}) => L(T[k]).replace(/\{(\w)\}/g, (_, x) => v[x]);
 // st: stream ('lit' or 'sci', missing = all) · c: cover · f: files
 const F = (n, sz) => [['dl', 'files/'+n+'.pdf', sz]];
 const ALL = [
- {id:'b1',lv:'bac',u:1,ty:'Lesson',t:['التعبير عن التنازل (Concession)','Exprimer la concession','Expressing concession'],s:'although, though, even though, despite, in spite of'},
- {id:'b2',lv:'bac',u:1,ty:'Lesson',t:['أدوات الزمن (Time conjunctions)','Les conjonctions de temps','Time conjunctions'],s:'as soon as, when, after, before, until'},
- {id:'b3',lv:'bac',u:1,ty:'Lesson',t:['العادة والقدرة والإلزام في الماضي','Habitude, capacité et obligation au passé','Past habit, ability and obligation'],s:'used to, could, managed to, was able to, had to'},
+// Bac lesson pages (lessons/<id>/), generated from lessons/list.js: u 10 = tenses, u 11 = connectors
+ {id:'L1',lv:'bac',u:10,ty:'Lesson',les:'present-simple',t:"Present simple",s:["Safety First · We Are a Family","Safety First · We Are a Family","Safety First · We Are a Family"],f:[['open','lessons/present-simple/','']]},
+ {id:'L2',lv:'bac',u:10,ty:'Lesson',les:'past-simple-past-perfect',t:"Past simple & past perfect",s:["Ancient Civilizations · We Are a Family","Civilisations anciennes · We Are a Family","Ancient Civilizations · We Are a Family"],f:[['open','lessons/past-simple-past-perfect/','']]},
+ {id:'L3',lv:'bac',u:10,st:'lit',ty:'Lesson',les:'used-to-had-to',t:"Used to · had to · was able to",s:["Ancient Civilizations","Civilisations anciennes","Ancient Civilizations"],f:[['open','lessons/used-to-had-to/','']]},
+ {id:'L4',lv:'bac',u:10,ty:'Lesson',les:'passive',t:"Passive voice: present simple & continuous",s:["Ethics in Business","Éthique dans les affaires","Ethics in Business"],f:[['open','lessons/passive/','']]},
+ {id:'L5',lv:'bac',u:10,ty:'Lesson',les:'reported-speech',t:"Reported speech",s:["Safety First · Education in the World","Safety First · Éducation","Safety First · Education in the World"],f:[['open','lessons/reported-speech/','']]},
+ {id:'L6',lv:'bac',u:10,ty:'Lesson',les:'conditional-1-2',t:"Conditional: types 1 & 2",s:["Safety First · Astronomy · Education in the World","Safety First · Astronomie · Éducation","Safety First · Astronomy · Education in the World"],f:[['open','lessons/conditional-1-2/','']]},
+ {id:'L7',lv:'bac',u:10,st:'lit',ty:'Lesson',les:'conditional-3',t:"Conditional: type 3",s:["Education in the World","Éducation dans le monde","Education in the World"],f:[['open','lessons/conditional-3/','']]},
+ {id:'L8',lv:'bac',u:10,st:'sci',ty:'Lesson',les:'suppose-what-if',t:"Suppose · what if",s:["Astronomy and the Solar System","Astronomie et système solaire","Astronomy and the Solar System"],f:[['open','lessons/suppose-what-if/','']]},
+ {id:'L9',lv:'bac',u:10,ty:'Lesson',les:'wish-high-time',t:"Wish · It's high time",s:["Ethics in Business · Education in the World","Éthique dans les affaires · Éducation","Ethics in Business · Education in the World"],f:[['open','lessons/wish-high-time/','']]},
+ {id:'L10',lv:'bac',u:10,ty:'Lesson',les:'advice',t:"Advice: should · ought to · had better",s:["Ethics in Business · Education · We Are a Family","Éthique · Éducation · We Are a Family","Ethics in Business · Education · We Are a Family"],f:[['open','lessons/advice/','']]},
+ {id:'L11',lv:'bac',u:10,ty:'Lesson',les:'obligation',t:"Obligation: must · have to",s:["Ethics in Business · Education in the World","Éthique dans les affaires · Éducation","Ethics in Business · Education in the World"],f:[['open','lessons/obligation/','']]},
+ {id:'L12',lv:'bac',u:10,st:'sci',ty:'Lesson',les:'hypotheses',t:"Hypotheses: may · might · could · can",s:["Safety First","Safety First","Safety First"],f:[['open','lessons/hypotheses/','']]},
+ {id:'L13',lv:'bac',u:10,ty:'Lesson',les:'gerund',t:"Gerund: enjoy · like · dislike + -ing",s:["Safety First · We Are a Family","Safety First · We Are a Family","Safety First · We Are a Family"],f:[['open','lessons/gerund/','']]},
+ {id:'L14',lv:'bac',u:10,ty:'Lesson',les:'rather-prefer',t:"I'd rather · I'd prefer",s:["We Are a Family","We Are a Family","We Are a Family"],f:[['open','lessons/rather-prefer/','']]},
+ {id:'L15',lv:'bac',u:10,st:'sci',ty:'Lesson',les:'imperative',t:"Imperative",s:["Safety First","Safety First","Safety First"],f:[['open','lessons/imperative/','']]},
+ {id:'L16',lv:'bac',u:10,st:'sci',ty:'Lesson',les:'state-action-verbs',t:"State & action verbs",s:["Astronomy and the Solar System","Astronomie et système solaire","Astronomy and the Solar System"],f:[['open','lessons/state-action-verbs/','']]},
+ {id:'L17',lv:'bac',u:11,st:'lit',ty:'Lesson',les:'time-conjunctions',t:"Time conjunctions",s:["Ancient Civilizations","Civilisations anciennes","Ancient Civilizations"],f:[['open','lessons/time-conjunctions/','']]},
+ {id:'L18',lv:'bac',u:11,ty:'Lesson',les:'condition',t:"Condition: provided that · as long as",s:["Ethics in Business","Éthique dans les affaires","Ethics in Business"],f:[['open','lessons/condition/','']]},
+ {id:'L19',lv:'bac',u:11,ty:'Lesson',les:'unless',t:"Unless",s:["الأخلاق في الأعمال · التعليم في العالم","Éthique dans les affaires · Éducation","Ethics in Business · Education"],f:[['open','lessons/unless/','']]},
+ {id:'L20',lv:'bac',u:11,ty:'Lesson',les:'cause',t:"Cause: because · since · due to",s:["Ethics in Business · Safety First","Éthique · Safety First","Ethics in Business · Safety First"],f:[['open','lessons/cause/','']]},
+ {id:'L21',lv:'bac',u:11,ty:'Lesson',les:'result',t:"Result: so · thus · as a result",s:["Ethics in Business · Safety First","Éthique · Safety First","Ethics in Business · Safety First"],f:[['open','lessons/result/','']]},
+ {id:'L22',lv:'bac',u:11,ty:'Lesson',les:'so-such-that',t:"So … that · such … that",s:["Ethics in Business","Éthique dans les affaires","Ethics in Business"],f:[['open','lessons/so-such-that/','']]},
+ {id:'L23',lv:'bac',u:11,ty:'Lesson',les:'concession',t:"Concession: although · despite · however",s:["Ancient Civilizations · Safety First · Astronomy","Civilisations · Safety First · Astronomie","Ancient Civilizations · Safety First · Astronomy"],f:[['open','lessons/concession/','']]},
+ {id:'L24',lv:'bac',u:11,ty:'Lesson',les:'similarities-differences',t:"Similarities & differences: like · unlike · whereas",s:["Astronomy · Education in the World","Astronomie · Éducation","Astronomy · Education in the World"],f:[['open','lessons/similarities-differences/','']]},
+ {id:'L25',lv:'bac',u:11,st:'lit',ty:'Lesson',les:'comparatives',t:"Comparatives & superlatives",s:["Ancient Civilizations · Education in the World","Civilisations anciennes · Éducation","Ancient Civilizations · Education in the World"],f:[['open','lessons/comparatives/','']]},
  {id:'b5',lv:'bac',u:1,ty:'Exercises',t:['ابنِ فقرتك · الحضارات','Construis ton paragraphe · Civilisations','Build your paragraph · Civilizations'],s:['كتيّب مجاني لكل مواضيع فقرة البكالوريا','Livret gratuit · tous les sujets de paragraphe du Bac','Free booklet · every Bac paragraph topic']},
- {id:'b6',lv:'bac',u:2,ty:'Lesson',t:['التعبير عن الشرط (Condition)','Exprimer la condition','Expressing condition'],s:'as long as, provided that, only if, but only if'},
- {id:'b7',lv:'bac',u:2,ty:'Lesson',t:['Unless','Unless','Unless'],s:['إعادة صياغة if… not بـ unless على نمط البكالوريا','Réécrire if… not avec unless, style Bac','Rewrite if… not with unless, Bac style']},
  {id:'b8',lv:'bac',u:2,ty:'Exercises',t:['كتيّب القواعد: الشرط و unless','Livret de grammaire : condition et unless','Grammar booklet: condition & unless'],s:['دروس وتمارين مع الحلول','Cours et exercices corrigés','Lessons and exercises with answers']},
  {id:'b9',lv:'bac',u:2,ty:'Exercises',t:['كتيّب كتابة الفقرة','Livret d’écriture du paragraphe','Paragraph-writing booklet'],s:['المشكلة، الأسباب، النتائج، الحلول','Problème, causes, conséquences, solutions','Problem, causes, consequences, solutions']},
  {id:'b10',lv:'bac',u:2,ty:'Exam',t:['خمسة اختبارات عن الأخلاق والفساد','Cinq examens sur l’éthique et la corruption','Five tests on ethics & corruption'],s:['اختبارات كاملة مع سلّم التنقيط','Sujets complets avec barème','Full model tests with marking grids']},
@@ -290,6 +311,8 @@ const ALL = [
 // item 1: only what can be opened or downloaded is shown
 const items = ALL.filter(x => x.f);
 const units = [
+ {lv:'bac',u:10,t:['التصريف وأشكال الفعل','Conjugaison et formes verbales','Tenses & verb forms']},
+ {lv:'bac',u:11,t:['أدوات الربط','Connecteurs','Connectors']},
  {lv:'bac',u:1,t:['الحضارات القديمة','Les civilisations anciennes','Ancient Civilizations']},
  {lv:'bac',u:2,t:['الأخلاق في الأعمال','L’éthique dans les affaires','Ethics in Business']},
  {lv:'bac',u:9,t:['تدريب لكل الوحدات','Entraînement pour toutes les unités','Training for every unit']},
@@ -309,12 +332,13 @@ const inStream = x => streamF==='all' || !x.st || x.st===streamF;
 // ---------- pieces ----------
 const dlBtns = x => x.f
  ? `<span class="dls">${x.f.map(([k,h,sz])=>k==='open'
-   ? `<a class="dl go" href="${h}" target="_blank" rel="noopener">${ic('play','ic flip')}${t('open')}</a>`
+   ? `<a class="dl go" href="${h}"${h.startsWith('lessons/')?'':' target="_blank" rel="noopener"'}>${ic('play','ic flip')}${t('open')}</a>`
    : `<a class="dl" href="${h}" download>${ic('dl')}${t('dl')} <small>${sz}</small></a>`).join('')}</span>`
  : `<span class="dls"><button class="dl" disabled>${t('soonBtn')}</button></span>`;
-const lead = x => x.c ? `<img class="cov" src="assets/covers/${x.c}.jpg" width="42" height="59" alt="" loading="lazy">` : `<span class="ty ${x.ty}">${t(x.ty+'1')}</span>`;
+const DONE = (() => { try { return new Set(JSON.parse(localStorage.getItem('md-done') || '[]')); } catch (e) { return new Set(); } })();
+const lead = x => x.les && DONE.has(x.les) ? `<span class="ty ${x.ty}">✓ ${t(x.ty+'1')}</span>` : x.c ? `<img class="cov" src="assets/covers/${x.c}.jpg" width="42" height="59" alt="" loading="lazy">` : `<span class="ty ${x.ty}">${t(x.ty+'1')}</span>`;
 const itemRow = x => `<li id="it-${x.id}" class="${hit===x.id?'hit':''}">${lead(x)}<span class="t">${esc(L(x.t))}${sub(x.t)}<span>${x.st?`<em class="stl">${t(STREAMS[x.st])}</em> · `:''}<bdi>${esc(L(x.s))}</bdi></span></span>${dlBtns(x)}</li>`;
-const unitTag = un => un.lv==='bem' ? 'BEM' : un.u===9 ? t('allUnits') : t('unit')+' '+un.u;
+const unitTag = un => un.lv==='bem' ? 'BEM' : un.u>=10 ? t('gram') : un.u===9 ? t('allUnits') : t('unit')+' '+un.u;
 const unitCard = (un, list) => `<article class="card unit"><span class="tag">${unitTag(un)}</span><h3>${esc(L(un.t))}</h3>${sub(un.t)}<ul class="items">${list.map(itemRow).join('') || `<li class="none">${t('none')}</li>`}</ul></article>`;
 const head = (k, sk, acts = '') => `<div class="ph"><div><h1>${t(k)}</h1>${sub(T[k])}<p>${t(sk)}</p></div><div class="acts">${acts}</div></div>`;
 const streamPills = () => `<div class="row" role="group"><span class="lbl">${t('stream')}</span>${Object.entries(STREAMS).map(([k,n])=>`<button class="pill ${streamF===k?'on':''}" data-stream="${k}">${t(n)}</button>`).join('')}</div>`;
