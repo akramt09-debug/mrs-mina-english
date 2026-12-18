@@ -1,4 +1,4 @@
-// Ordered list of Bac lessons. g: 't' = tenses & verb forms, 'c' = connectors. st: 'all' | 'lit' | 'sci'.
+// Ordered list of lessons (lv 'bac' or 'bem'; missing lv = bac). g: 't' = tenses & verb forms, 'c' = connectors. st: 'all' | 'lit' | 'sci'.
 // Source: ministry learning progressions (التدرجات السنوية), September 2022.
 window.LESSONS = [
  {id:'present-simple', g:'t', st:'all', t:'Present simple'},
@@ -25,5 +25,23 @@ window.LESSONS = [
  {id:'so-such-that', g:'c', st:'all', t:'So … that · such … that'},
  {id:'concession', g:'c', st:'all', t:'Concession: although · despite · however'},
  {id:'similarities-differences', g:'c', st:'all', t:'Similarities & differences: like · unlike · whereas'},
- {id:'comparatives', g:'c', st:'lit', t:'Comparatives & superlatives'}
+ {id:'comparatives', g:'c', st:'lit', t:'Comparatives & superlatives'},
+ // BEM (4AM) lessons, from Mrs Mina's BEM Magazine 4AM (16 lessons; "Sequencers & past simple" split in two)
+ {id:'bem-past-simple', lv:'bem', g:'t', st:'all', t:'Past simple'},
+ {id:'bem-passive', lv:'bem', g:'t', st:'all', t:'The passive voice (past simple)'},
+ {id:'bem-past-continuous', lv:'bem', g:'t', st:'all', t:'Past simple & past continuous'},
+ {id:'bem-present-perfect', lv:'bem', g:'t', st:'all', t:'Present perfect: ever · never · just'},
+ {id:'bem-imperative', lv:'bem', g:'t', st:'all', t:'The imperative'},
+ {id:'bem-modals', lv:'bem', g:'t', st:'all', t:'should · must · have to'},
+ {id:'bem-first-conditional', lv:'bem', g:'t', st:'all', t:'The first conditional'},
+ {id:'bem-likes-ving', lv:'bem', g:'t', st:'all', t:'Likes & dislikes + V-ing'},
+ {id:'bem-phrasal-verbs', lv:'bem', g:'t', st:'all', t:'Phrasal verbs'},
+ {id:'bem-sequencers', lv:'bem', g:'c', st:'all', t:'Sequencers: first · then · finally'},
+ {id:'bem-cause-effect', lv:'bem', g:'c', st:'all', t:'Cause & effect'},
+ {id:'bem-comparatives', lv:'bem', g:'c', st:'all', t:'Comparatives'},
+ {id:'bem-superlative', lv:'bem', g:'c', st:'all', t:'The superlative'},
+ {id:'bem-similarities', lv:'bem', g:'c', st:'all', t:'Similarities & differences'},
+ {id:'bem-arguments', lv:'bem', g:'c', st:'all', t:'Arguments & opinions'},
+ {id:'bem-qualifiers', lv:'bem', g:'c', st:'all', t:'Qualifiers & strong adjectives'},
+ {id:'bem-prefixes-suffixes', lv:'bem', g:'c', st:'all', t:'Prefixes & suffixes'}
 ];

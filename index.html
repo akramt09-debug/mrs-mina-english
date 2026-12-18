@@ -10,9 +10,7 @@
 <meta name="theme-color" content="#231938">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="Mrs Mina">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Source+Sans+3:wght@400;600;700&family=Cairo:wght@400;600;700&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 :root{
  --ground:#e3ddef;--panel:#f3f0f9;--card:#fbfaff;--ink:#1f1535;--mute:#655d80;--line:#e1daee;--grid:#e9e4f3;
@@ -116,6 +114,14 @@ main{position:relative;background:var(--panel);border-radius:30px;padding:clamp(
 .plate img{width:100%;max-width:380px;height:auto}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.plate{order:-1;padding:10px}.plate img{max-width:230px}}
 
+.today{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;margin-bottom:24px}
+@media(max-width:760px){.today{grid-template-columns:minmax(0,1fr)}}
+.today .card{padding:18px 20px}
+.today h3{margin:0 0 4px;font-size:20px}.today .qs{font-size:18px;font-weight:600;margin:10px 0;direction:ltr;text-align:left}
+.today .opts{display:flex;flex-wrap:wrap;gap:8px;direction:ltr}.today .opts button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:var(--panel);cursor:pointer;font-weight:700;color:var(--ink)}
+.today .opts button.ok{border-color:#1e7f4f;background:#e3f5ea;color:#1e7f4f}.today .opts button.no{border-color:#b3264a;background:#fbe6ec;color:#b3264a}
+.today .res{margin-top:10px;font-weight:700}.today .res a{color:var(--acc)}
+.cd b{display:block;font:700 56px/1 'Fredoka',sans-serif;color:var(--acc)}.cd small{display:block;color:var(--mute)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:24px}
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stat{display:block;padding:18px 20px;color:var(--ink);text-decoration:none;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
@@ -259,7 +265,14 @@ const T = {
  none:['لا شيء هنا بعد · يُضاف قريبًا','Rien ici pour le moment · bientôt','Nothing here yet · coming soon'],
  dl:['تحميل','Télécharger','Download'], open:['افتح','Ouvrir','Open'], soonBtn:['قريبًا','Bientôt','Soon'],
  exT:['الاختبارات والتمارين','Examens et exercices','Tests and exercises'], exSub:['نماذج اختبارات وسلاسل تمارين مع الحلول','Sujets types et séries d’exercices corrigés','Model tests and exercise series with answer keys'],
- page:['صفحة','Page','Page'], noMatch:['لا نتيجة','Aucun résultat','No match']
+ page:['صفحة','Page','Page'], noMatch:['لا نتيجة','Aucun résultat','No match'],
+ calcL:['احسب معدلك','Calcule ta moyenne','Work out your average'],
+ qday:['سؤال اليوم','Question du jour','Question of the day'], qnew:['سؤال جديد كل يوم','Une nouvelle question chaque jour','A new question every day'],
+ right:['صحيح! أحسنت 👏','Correct ! Bravo 👏','Correct! Well done 👏'], wrongA:['ليس تمامًا. الجواب:','Pas tout à fait. Réponse :','Not quite. Answer:'],
+ seeLesson:['راجع الدرس','Revoir la leçon','Review the lesson'], comeBack:['عُد غدًا لسؤال جديد','Reviens demain pour une nouvelle question','Come back tomorrow for a new question'],
+ streakD:['🔥 {n} أيام متتالية','🔥 {n} jours de suite','🔥 {n} days in a row'],
+ left:['يومًا متبقيًا','jours restants','days left'], toBac:['على البكالوريا','avant le Bac','until the Bac'], toBem:['على شهادة التعليم المتوسط','avant le BEM','until the BEM'],
+ approx:['تاريخ تقريبي، يُحدَّث عند إعلان الوزارة','Date approximative, mise à jour à l’annonce du ministère','Approximate date, updated when the ministry announces it']
 };
 const t = (k, v = {}) => L(T[k]).replace(/\{(\w)\}/g, (_, x) => v[x]);
 
@@ -293,16 +306,33 @@ const ALL = [
  {id:'L23',lv:'bac',u:11,ty:'Lesson',les:'concession',t:"Concession: although · despite · however",s:["Ancient Civilizations · Safety First · Astronomy","Civilisations · Safety First · Astronomie","Ancient Civilizations · Safety First · Astronomy"],f:[['open','lessons/concession/','']]},
  {id:'L24',lv:'bac',u:11,ty:'Lesson',les:'similarities-differences',t:"Similarities & differences: like · unlike · whereas",s:["Astronomy · Education in the World","Astronomie · Éducation","Astronomy · Education in the World"],f:[['open','lessons/similarities-differences/','']]},
  {id:'L25',lv:'bac',u:11,st:'lit',ty:'Lesson',les:'comparatives',t:"Comparatives & superlatives",s:["Ancient Civilizations · Education in the World","Civilisations anciennes · Éducation","Ancient Civilizations · Education in the World"],f:[['open','lessons/comparatives/','']]},
+ {id:'B1',lv:'bem',u:10,ty:'Lesson',les:'bem-past-simple',t:"Past simple",s:["المقطع 1 · المعالم والشخصيات البارزة","Séquence 1 · Monuments et personnalités","Sequence 1 · Landmarks & Figures"],f:[['open','lessons/bem-past-simple/','']]},
+ {id:'B2',lv:'bem',u:10,ty:'Lesson',les:'bem-passive',t:"The passive voice (past simple)",s:["المقطع 1 · المعالم والشخصيات البارزة","Séquence 1 · Monuments et personnalités","Sequence 1 · Landmarks & Figures"],f:[['open','lessons/bem-passive/','']]},
+ {id:'B3',lv:'bem',u:10,ty:'Lesson',les:'bem-past-continuous',t:"Past simple & past continuous",s:["المقطع 2 · شخصيتي وتجاربي","Séquence 2 · Personnalité et expériences","Sequence 2 · Personality & Experiences"],f:[['open','lessons/bem-past-continuous/','']]},
+ {id:'B4',lv:'bem',u:10,ty:'Lesson',les:'bem-present-perfect',t:"Present perfect: ever · never · just",s:["المقطع 2 · شخصيتي وتجاربي","Séquence 2 · Personnalité et expériences","Sequence 2 · Personality & Experiences"],f:[['open','lessons/bem-present-perfect/','']]},
+ {id:'B5',lv:'bem',u:10,ty:'Lesson',les:'bem-imperative',t:"The imperative",s:["المقطع 3 · مجتمعي والمواطنة","Séquence 3 · Communauté et citoyenneté","Sequence 3 · Community & Citizenship"],f:[['open','lessons/bem-imperative/','']]},
+ {id:'B6',lv:'bem',u:10,ty:'Lesson',les:'bem-modals',t:"should · must · have to",s:["المقطع 3 · مجتمعي والمواطنة","Séquence 3 · Communauté et citoyenneté","Sequence 3 · Community & Citizenship"],f:[['open','lessons/bem-modals/','']]},
+ {id:'B7',lv:'bem',u:10,ty:'Lesson',les:'bem-first-conditional',t:"The first conditional",s:["المقطع 3 · مجتمعي والمواطنة","Séquence 3 · Communauté et citoyenneté","Sequence 3 · Community & Citizenship"],f:[['open','lessons/bem-first-conditional/','']]},
+ {id:'B8',lv:'bem',u:10,ty:'Lesson',les:'bem-likes-ving',t:"Likes & dislikes + V-ing",s:["المقطع 3 · مجتمعي والمواطنة","Séquence 3 · Communauté et citoyenneté","Sequence 3 · Community & Citizenship"],f:[['open','lessons/bem-likes-ving/','']]},
+ {id:'B9',lv:'bem',u:10,ty:'Lesson',les:'bem-phrasal-verbs',t:"Phrasal verbs",s:["المقطع 2 · شخصيتي وتجاربي","Séquence 2 · Personnalité et expériences","Sequence 2 · Personality & Experiences"],f:[['open','lessons/bem-phrasal-verbs/','']]},
+ {id:'B10',lv:'bem',u:11,ty:'Lesson',les:'bem-sequencers',t:"Sequencers: first · then · finally",s:["المقطع 1 · المعالم والشخصيات البارزة","Séquence 1 · Monuments et personnalités","Sequence 1 · Landmarks & Figures"],f:[['open','lessons/bem-sequencers/','']]},
+ {id:'B11',lv:'bem',u:11,ty:'Lesson',les:'bem-cause-effect',t:"Cause & effect",s:["المقطع 1 · المعالم والشخصيات البارزة","Séquence 1 · Monuments et personnalités","Sequence 1 · Landmarks & Figures"],f:[['open','lessons/bem-cause-effect/','']]},
+ {id:'B12',lv:'bem',u:11,ty:'Lesson',les:'bem-comparatives',t:"Comparatives",s:["المقطع 1 · المعالم والشخصيات البارزة","Séquence 1 · Monuments et personnalités","Sequence 1 · Landmarks & Figures"],f:[['open','lessons/bem-comparatives/','']]},
+ {id:'B13',lv:'bem',u:11,ty:'Lesson',les:'bem-superlative',t:"The superlative",s:["المقطع 2 · شخصيتي وتجاربي","Séquence 2 · Personnalité et expériences","Sequence 2 · Personality & Experiences"],f:[['open','lessons/bem-superlative/','']]},
+ {id:'B14',lv:'bem',u:11,ty:'Lesson',les:'bem-similarities',t:"Similarities & differences",s:["المقطع 2 · شخصيتي وتجاربي","Séquence 2 · Personnalité et expériences","Sequence 2 · Personality & Experiences"],f:[['open','lessons/bem-similarities/','']]},
+ {id:'B15',lv:'bem',u:11,ty:'Lesson',les:'bem-arguments',t:"Arguments & opinions",s:["المقطع 3 · مجتمعي والمواطنة","Séquence 3 · Communauté et citoyenneté","Sequence 3 · Community & Citizenship"],f:[['open','lessons/bem-arguments/','']]},
+ {id:'B16',lv:'bem',u:11,ty:'Lesson',les:'bem-qualifiers',t:"Qualifiers & strong adjectives",s:["المقطع 1 · المعالم والشخصيات البارزة","Séquence 1 · Monuments et personnalités","Sequence 1 · Landmarks & Figures"],f:[['open','lessons/bem-qualifiers/','']]},
+ {id:'B17',lv:'bem',u:11,ty:'Lesson',les:'bem-prefixes-suffixes',t:"Prefixes & suffixes",s:["المقطع 2 · شخصيتي وتجاربي","Séquence 2 · Personnalité et expériences","Sequence 2 · Personality & Experiences"],f:[['open','lessons/bem-prefixes-suffixes/','']]},
  {id:'b5',lv:'bac',u:1,ty:'Exercises',t:['ابنِ فقرتك · الحضارات','Construis ton paragraphe · Civilisations','Build your paragraph · Civilizations'],s:['كتيّب مجاني لكل مواضيع فقرة البكالوريا','Livret gratuit · tous les sujets de paragraphe du Bac','Free booklet · every Bac paragraph topic']},
  {id:'b8',lv:'bac',u:2,ty:'Exercises',t:['كتيّب القواعد: الشرط و unless','Livret de grammaire : condition et unless','Grammar booklet: condition & unless'],s:['دروس وتمارين مع الحلول','Cours et exercices corrigés','Lessons and exercises with answers']},
  {id:'b9',lv:'bac',u:2,ty:'Exercises',t:['كتيّب كتابة الفقرة','Livret d’écriture du paragraphe','Paragraph-writing booklet'],s:['المشكلة، الأسباب، النتائج، الحلول','Problème, causes, conséquences, solutions','Problem, causes, consequences, solutions']},
  {id:'b10',lv:'bac',u:2,ty:'Exam',t:['خمسة اختبارات عن الأخلاق والفساد','Cinq examens sur l’éthique et la corruption','Five tests on ethics & corruption'],s:['اختبارات كاملة مع سلّم التنقيط','Sujets complets avec barème','Full model tests with marking grids']},
+ {id:'b12',lv:'bac',u:2,st:'sci',ty:'Exam',t:['موضوعان تجريبيان للبكالوريا · الأخلاق في الأعمال','Deux sujets blancs du Bac · Éthique','Two Bac mock exams · Ethics in Business'],s:['الفساد والأخلاق في الأعمال · بدون حلول','Corruption et éthique · sans corrigé','Corruption & business ethics · no answer key'],f:F('Bac_3AS_Corruption_Ethics_2_Mock_Exams','55 KB')},
  {id:'b15',lv:'bac',u:9,ty:'Exercises',t:['ساحة تدريب البكالوريا · على الإنترنت','Arène du Bac · en ligne','Bac English Arena · online'],s:['إعادة صياغة، أصوات، فقرة، واختبار سريع على 20 مع تصحيح فوري','Réécriture, sons, paragraphe et sprint sur 20, corrigés tout de suite','Rewriting, sounds, paragraph builder and a timed sprint /20, marked at once'],f:[['open','arena/','']]},
  {id:'b16',lv:'bac',u:9,st:'lit',ty:'Exercises',t:['منطقة التدريب · آداب ولغات','Zone d’entraînement · lettres et langues','Bac Training Zone · letters & languages'],s:['20 سلسلة · 225 تمرينًا · 3 مستويات · مع الحلول','20 séries · 225 exercices · 3 niveaux · corrigés','20 series · 225 exercises · 3 levels · answer keys'],f:F('Bac_Training_Zone_LIT_Exercises','1.1 MB')},
  {id:'b17',lv:'bac',u:9,st:'sci',ty:'Exercises',c:'bac-sci-training-zone',t:['منطقة التدريب · الشعب العلمية','Zone d’entraînement · filières scientifiques','Bac Training Zone · scientific streams'],s:['20 سلسلة · 223 تمرينًا · 3 مستويات · مع الحلول','20 séries · 223 exercices · 3 niveaux · corrigés','20 series · 223 exercises · 3 levels · answer keys'],f:F('Bac_Training_Zone_SCI_Exercises','1.1 MB')},
  {id:'b18',lv:'bac',u:9,st:'lit',ty:'Exercises',c:'bac-lit-paragraph-lab',t:['مخبر الفقرة · آداب ولغات','Paragraph Lab · lettres et langues','Paragraph Lab · letters & languages'],s:['10 مهام و6 طرق لبناء الفقرة','10 missions et 6 méthodes pour construire un paragraphe','10 missions · 6 methods to build a paragraph'],f:F('Paragraph_Lab_LIT','0.5 MB')},
  {id:'b19',lv:'bac',u:9,st:'sci',ty:'Exercises',t:['مخبر الفقرة · الشعب العلمية','Paragraph Lab · filières scientifiques','Paragraph Lab · scientific streams'],s:['10 مهام و6 طرق لبناء الفقرة','10 missions et 6 méthodes pour construire un paragraphe','10 missions · 6 methods to build a paragraph'],f:F('Paragraph_Lab_SCI','0.5 MB')},
- {id:'m1',lv:'bem',u:0,ty:'Lesson',t:['المبني للمجهول · الماضي البسيط (Passive voice)','La voix passive · prétérit','Passive voice · past simple'],s:['الاختراعات والاكتشافات','Inventions et découvertes','Inventions & discoveries']},
  {id:'m2',lv:'bem',u:0,ty:'Summary',t:['قائمة الأفعال الشاذة (Irregular verbs)','Liste des verbes irréguliers','Irregular verbs list'],s:['المصدر، الماضي، اسم المفعول','Base verbale, prétérit, participe passé','Base form, past simple, past participle']},
  {id:'m3',lv:'bem',u:0,ty:'Summary',t:['نموذج كتابة: اختراع','Modèle d’écriture : une invention','Writing model: an invention'],s:['مخطط الفقرة ونموذج','Plan et modèle de paragraphe','Paragraph plan and model']},
  {id:'m4',lv:'bem',u:0,ty:'Summary',t:['نموذج كتابة: معلم تاريخي','Modèle d’écriture : un monument','Writing model: a landmark'],s:['مخطط الفقرة ونموذج','Plan et modèle de paragraphe','Paragraph plan and model']},
@@ -313,6 +343,8 @@ const items = ALL.filter(x => x.f);
 const units = [
  {lv:'bac',u:10,t:['التصريف وأشكال الفعل','Conjugaison et formes verbales','Tenses & verb forms']},
  {lv:'bac',u:11,t:['أدوات الربط','Connecteurs','Connectors']},
+ {lv:'bem',u:10,t:['التصريف وأشكال الفعل','Conjugaison et formes verbales','Tenses & verb forms']},
+ {lv:'bem',u:11,t:['أدوات الربط والتعبير','Connecteurs et expression','Connectors & expression']},
  {lv:'bac',u:1,t:['الحضارات القديمة','Les civilisations anciennes','Ancient Civilizations']},
  {lv:'bac',u:2,t:['الأخلاق في الأعمال','L’éthique dans les affaires','Ethics in Business']},
  {lv:'bac',u:9,t:['تدريب لكل الوحدات','Entraînement pour toutes les unités','Training for every unit']},
@@ -359,6 +391,7 @@ const views = {
   return `<section class="hero"><div><h1>${t('heroT')}</h1>${sub(T.heroT)}<p>${t('heroP')}</p>
     <div class="acts"><a class="btn" href="#${lv}">${ic(lv==='bac'?'cap':'book')}${t(lv==='bac'?'startBac':'goBem')}</a><a class="btn sec" href="arena/">${ic('play','ic flip')}${t('practise')}</a><button class="btn sec" data-welcome>${t('change')}</button></div></div>
     <div class="card plate"><img src="assets/logo.png" width="900" height="665" alt="Mrs Mina Demmou, English teacher"></div></section>`
+  + `<div class="today" id="today"></div>`
   + `<div class="stats">
     ${stat(lv==='bac','#bac','stBac',bac.length,t('free'))}
     ${stat(lv==='bem','#bem','stBem',bem.length,bem.length?t('free'):t('soonBtn'))}
@@ -399,6 +432,7 @@ function render(anim = true){
  tabs.innerHTML = pages.map(p=>`<a ${cur(p)} href="#${p.id}">${ic(p.i)}<span>${t(p.id)}</span></a>`).join('');
  main.innerHTML = `<div class="${anim?'view':''}">${views[id]()}</div>`;
  countUp();
+ if (id === 'home') fillToday();
  if (hit) { const el = document.getElementById('it-'+hit); if (el) el.scrollIntoView({block:'center',behavior:'smooth'}); hit = null; }
 }
 function countUp(){
@@ -406,6 +440,38 @@ function countUp(){
  for (const b of main.querySelectorAll('[data-n]')) { const n = +b.dataset.n, t0 = performance.now();
   const step = tm => { const p = Math.min(1,(tm-t0)/900); b.textContent = Math.round(n*(1-Math.pow(1-p,3))); if (p<1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
 }
+
+// ---------- question of the day + countdown ----------
+// Exam dates: approximate until the ministry announces them (then set approx:false).
+const EXAMS = { bac:{ date:'2027-06-06', approx:true }, bem:{ date:'2027-05-18', approx:true } };
+let DAILY = null;
+async function fillToday(){
+ const box = document.getElementById('today'); if (!box) return;
+ const lv = level==='bem' ? 'bem' : 'bac';
+ const ex = EXAMS[lv], days = Math.max(0, Math.ceil((new Date(ex.date+'T08:00:00') - new Date())/864e5));
+ const cd = `<div class="card cd"><h3>⏳ ${t(lv==='bem'?'toBem':'toBac')}</h3><b>${days}</b><small>${t('left')}</small>${ex.approx?`<small>${t('approx')}</small>`:''}<a class="btn sec" style="margin-top:12px" href="calc/">🧮 ${t('calcL')}</a></div>`;
+ box.innerHTML = `<div class="card" id="qd"><h3>✨ ${t('qday')}</h3><p class="muted">${t('qnew')}</p></div>` + cd;
+ try { if (!DAILY) DAILY = await (await fetch('lessons/daily.json')).json(); } catch (e) { return; }
+ const pool = DAILY.filter(q => q.lv===lv && (lv!=='bac' || streamF==='all' || q.st==='all' || q.st===streamF)); if (!pool.length) return;
+ const day = Math.floor(Date.now()/864e5), q = pool[day % pool.length];
+ let st = {}; try { st = JSON.parse(localStorage.getItem('md-daily')||'{}'); } catch (e) {}
+ const done = st.day === day;
+ const qd = document.getElementById('qd'); if (!qd) return;
+ qd.innerHTML = `<h3>✨ ${t('qday')}</h3><p class="qs">${esc(q.s)}</p><div class="opts">${q.o.map((o,i)=>`<button data-qd="${i}"${done?' disabled':''}>${esc(o)}</button>`).join('')}</div><div class="res" id="qdr"></div>`;
+ const show = (pick) => {
+  qd.querySelectorAll('[data-qd]').forEach(b => { b.disabled = true; const i = +b.dataset.qd; if (i===q.a) b.classList.add('ok'); else if (i===pick) b.classList.add('no'); });
+  const ok = pick===q.a;
+  document.getElementById('qdr').innerHTML = `${ok ? t('right') : t('wrongA')+' <span dir="ltr">'+esc(q.o[q.a])+'</span>'} · <a href="lessons/${q.id}/">${t('seeLesson')}</a><br><span class="muted">${t('comeBack')}${st.streak>1?' · '+t('streakD').replace('{n}',st.streak):''}</span>`;
+ };
+ if (done) show(st.pick);
+ qd.querySelectorAll('[data-qd]').forEach(b => b.onclick = () => {
+  const pick = +b.dataset.qd, ok = pick===q.a;
+  st = { day, pick, streak: ok ? ((st.lastOk===day-1 ? st.streak||0 : 0) + 1) : 0, lastOk: ok ? day : st.lastOk };
+  try { localStorage.setItem('md-daily', JSON.stringify(st)); } catch (e) {}
+  show(pick);
+ });
+}
+
 addEventListener('hashchange', () => { typeF = 'All'; render(); scrollTo(0,0); });
 main.addEventListener('click', e => {
  const b = e.target.closest('button'); if (!b) return;
